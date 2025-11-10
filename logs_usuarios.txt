@@ -1,0 +1,8 @@
+[10-11-2025 10:53:57] [CREACIÓN] [Usuario] -> Usuario{nombre=Ana Pérez, email=ana@example.com}
+[10-11-2025 10:53:57] [CREACIÓN] [Usuario] -> Usuario{nombre=Carlos López, email=carlos@example.com}
+[10-11-2025 10:53:57] [ACTUALIZACIÓN] [Usuario] -> Usuario{nombre=Ana Pérez, email=ana.perez@example.com}
+[10-11-2025 10:53:57] [ELIMINACIÓN] [Usuario] -> Usuario{nombre=Carlos López, email=carlos@example.com}
+[10-11-2025 10:54:01] [CREACIÓN] [Usuario] -> Usuario{nombre=Ana Pérez, email=ana@example.com}
+[10-11-2025 10:54:01] [CREACIÓN] [Usuario] -> Usuario{nombre=Carlos López, email=carlos@example.com}
+[10-11-2025 10:54:01] [ACTUALIZACIÓN] [Usuario] -> Usuario{nombre=Ana Pérez, email=ana.perez@example.com}
+[10-11-2025 10:54:01] [ELIMINACIÓN] [Usuario] -> Usuario{nombre=Carlos López, email=carlos@example.com}
